@@ -1,4 +1,5 @@
 {
-  "transform": {},
-  "extensionsToTreatAsEsm": [".ts"]
+  "transform": {
+    "^.+\\.ts$": "@swc/jest"
+  }
 }
